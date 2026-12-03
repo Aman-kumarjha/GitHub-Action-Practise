@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="intro">
+        <p class="eyebrow">Node.js · Express</p>
+        <h1>Calculator</h1>
+      </header>
+
+      <section class="calculator" aria-label="Calculator">
+        <div class="display">
+          <p id="expression" class="expression" aria-live="polite"></p>
+          <p id="display" class="value" aria-live="polite">0</p>
+        </div>
+        <p id="message" class="message" role="alert"></p>
+
+        <div class="keys" id="keys">
+          <button type="button" data-action="clear" class="key key-danger">AC</button>
+          <button type="button" data-action="backspace" class="key key-muted">DEL</button>
+          <button type="button" data-op="percent" class="key key-function">%</button>
+          <button type="button" data-op="sqrt" class="key key-function">√</button>
+
+          <button type="button" data-op="^" class="key key-function">xʸ</button>
+          <button type="button" data-op="%" class="key key-function">mod</button>
+          <button type="button" data-op="/" class="key key-operator">÷</button>
+          <button type="button" data-op="*" class="key key-operator">×</button>
+
+          <button type="button" data-digit="7" class="key">7</button>
+          <button type="button" data-digit="8" class="key">8</button>
+          <button type="button" data-digit="9" class="key">9</button>
+          <button type="button" data-op="-" class="key key-operator">−</button>
+
+          <button type="button" data-digit="4" class="key">4</button>
+          <button type="button" data-digit="5" class="key">5</button>
+          <button type="button" data-digit="6" class="key">6</button>
+          <button type="button" data-op="+" class="key key-operator">+</button>
+
+          <button type="button" data-digit="1" class="key">1</button>
+          <button type="button" data-digit="2" class="key">2</button>
+          <button type="button" data-digit="3" class="key">3</button>
+          <button type="button" data-action="equals" class="key key-equals">=</button>
+
+          <button type="button" data-digit="0" class="key key-zero">0</button>
+          <button type="button" data-digit="." class="key">.</button>
+        </div>
+      </section>
+
+      <p class="hint">
+        Keyboard: digits, + − * /, Enter, Backspace, Esc, % percentage, ^ power, m modulus, r square root.
+      </p>
+    </main>
+    <script src="/script.js"></script>
+  </body>
+</html>
